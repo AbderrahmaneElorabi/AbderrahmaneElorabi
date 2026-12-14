@@ -56,9 +56,9 @@
     <path d="M622 66h550" stroke="#ffffff" stroke-opacity=".1"/>
     <text x="648" y="49" fill="#c6ceda" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">ELOPASCAL  /  OUTPUT</text>
     <circle class="ready" cx="1138" cy="45" r="4" fill="#9dff00"/>
-    <rect x="650" y="85" width="119" height="34" rx="8" fill="#9dff00"/>
+    <rect x="650" y="85" width="164" height="34" rx="8" fill="#9dff00"/>
     <path d="m668 95 12 7-12 7z" fill="#101116"/>
-    <text x="723" y="107" fill="#101116" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">RUN PROGRAM</text>
+    <text x="691" y="107" fill="#101116" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">RUN PROGRAM</text>
     <text x="650" y="153" fill="#7f899a" font-family="monospace" font-size="13">$ elo run hello.pas</text>
     <text x="650" y="190" fill="#f3f6fb" font-family="monospace" font-size="20">Hello, world!</text>
     <path class="runline" d="M650 216h46" stroke="url(#accent)" stroke-width="2.5" stroke-linecap="round"/>
