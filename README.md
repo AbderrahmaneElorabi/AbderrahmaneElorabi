@@ -32,7 +32,7 @@ I learn by building, enjoy exploring how things work, and turn ideas into useful
 ## <img src="./assets/icons/code.svg" width="20" height="20" alt="" /> Featured projects
 
 <a href="https://elobot0.vercel.app">
-  <img src="./assets/elobot-project.svg" width="100%" alt="Illustration of the elobot website: one creator, many worlds." />
+  <img src="./assets/elobot-showcase.svg" width="100%" alt="Animated preview of the elobot website: one creator, many worlds." />
 </a>
 
 My personal website: a bold creative home inspired by technology, gaming, cameras, audio, and the digital world.
@@ -41,7 +41,7 @@ My personal website: a bold creative home inspired by technology, gaming, camera
 <a href="https://github.com/AbderrahmaneElorabi/elobot"><img src="https://img.shields.io/badge/VIEW_SOURCE-111111?style=for-the-badge&logo=github&logoColor=white" alt="View the elobot source code" /></a>
 
 <a href="https://elopascal.vercel.app">
-  <img src="./assets/elopascal-project.svg" width="100%" alt="Illustration of EloPascal, a browser-based Pascal coding and learning project." />
+  <img src="./assets/elopascal-showcase.svg" width="100%" alt="Animated preview of EloPascal's Pascal code editor and output terminal." />
 </a>
 
 A Pascal learning playground: write programs, run them, and step through how they work.

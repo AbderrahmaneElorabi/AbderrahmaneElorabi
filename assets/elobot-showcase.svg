@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">elobot creative media website preview</title>
+  <desc id="description">An animated dark browser preview with bold lime typography and a floating blue glass orb.</desc>
+  <style>
+    .orb { animation: float 7s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .orbit { animation: orbit 26s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .glint { animation: glint 4s ease-in-out infinite; }
+    .panel { transition: stroke .35s ease, fill .35s ease; }
+    .panel:hover { fill: #151c28; stroke: #39c7ff; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+    @keyframes orbit { to { transform: rotate(360deg); } }
+    @keyframes glint { 0%, 100% { opacity: .35; } 50% { opacity: .9; } }
+    @media (prefers-reduced-motion: reduce) {
+      .orb, .orbit, .glint { animation: none; }
+      .panel { transition: none; }
+    }
+  </style>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#fff" stroke-opacity=".035"/>
+    </pattern>
+    <radialGradient id="orb" cx=".28" cy=".2" r=".82">
+      <stop stop-color="#e7fbff"/>
+      <stop offset=".18" stop-color="#77dfff"/>
+      <stop offset=".58" stop-color="#168bff"/>
+      <stop offset="1" stop-color="#26336e"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9dff00"/>
+      <stop offset=".6" stop-color="#168bff"/>
+      <stop offset="1" stop-color="#7b61ff"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect x="2" y="2" width="1196" height="296" rx="20"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect x="2" y="2" width="1196" height="296" rx="20" fill="#101116"/>
+    <rect x="2" y="2" width="1196" height="296" rx="20" fill="url(#grid)"/>
+    <rect x="2" y="2" width="1196" height="3" fill="url(#edge)" opacity=".8"/>
+    <circle cx="29" cy="27" r="5" fill="#ff6258"/>
+    <circle cx="48" cy="27" r="5" fill="#ffbd2e"/>
+    <circle cx="67" cy="27" r="5" fill="#28c840"/>
+    <rect x="410" y="15" width="380" height="24" rx="12" fill="#1b1d24"/>
+    <text x="600" y="31" fill="#9ea5b3" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">elobot0.vercel.app</text>
+
+    <path d="M58 71h38v4H58z" fill="#9dff00"/>
+    <text x="58" y="101" fill="#b9c0cc" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3">ELOBOT / CREATIVE MEDIA</text>
+    <text x="54" y="159" fill="#f7f8fb" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="900" letter-spacing="-2">ONE CREATOR.</text>
+    <text x="54" y="210" fill="#9dff00" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="900" letter-spacing="-2">MANY WORLDS.</text>
+    <text x="58" y="242" fill="#aeb6c4" font-family="Arial, Helvetica, sans-serif" font-size="15">Technology  /  Gaming  /  Cameras  /  Audio</text>
+    <rect x="58" y="257" width="115" height="2" rx="1" fill="#39c7ff" opacity=".8"/>
+
+    <circle cx="1001" cy="157" r="108" fill="#168bff" fill-opacity=".08"/>
+    <rect class="panel" x="836" y="60" width="292" height="184" rx="18" fill="#121721" stroke="#ffffff" stroke-opacity=".12"/>
+    <text x="860" y="89" fill="#c6ceda" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">BUILT FOR THE CURIOUS</text>
+    <path d="M860 101h244" stroke="#ffffff" stroke-opacity=".08"/>
+    <g class="orbit">
+      <ellipse cx="1000" cy="163" rx="89" ry="36" transform="rotate(-24 1000 163)" stroke="#77dfff" stroke-opacity=".42" stroke-width="1.2"/>
+      <circle cx="1080" cy="126" r="3.5" fill="#9dff00"/>
+    </g>
+    <g class="orb">
+      <circle cx="1000" cy="163" r="49" fill="url(#orb)" stroke="#dff9ff" stroke-opacity=".58"/>
+      <ellipse cx="983" cy="144" rx="15" ry="7" transform="rotate(-32 983 144)" fill="#fff" fill-opacity=".4"/>
+    </g>
+    <circle class="glint" cx="1100" cy="210" r="3" fill="#9dff00"/>
+    <circle cx="900" cy="207" r="2" fill="#77dfff"/>
+  </g>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">EloPascal programming playground preview</title>
+  <desc id="description">An animated, polished code editor and terminal showing a Pascal program running successfully.</desc>
+  <style>
+    .window { transition: stroke .35s ease, fill .35s ease; }
+    .window:hover { stroke: #39c7ff; fill: #141a23; }
+    .cursor { animation: blink 1.1s steps(2, start) infinite; }
+    .ready { animation: ready 2.8s ease-in-out infinite; }
+    .runline { animation: runline 3.8s ease-in-out infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes ready { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    @keyframes runline { 0%, 100% { transform: translateX(0); opacity: .45; } 50% { transform: translateX(16px); opacity: .95; } }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .ready, .runline { animation: none; }
+      .window { transition: none; }
+    }
+  </style>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#fff" stroke-opacity=".03"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#168bff"/>
+      <stop offset=".55" stop-color="#39c7ff"/>
+      <stop offset="1" stop-color="#9dff00"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect x="2" y="2" width="1196" height="296" rx="20"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect x="2" y="2" width="1196" height="296" rx="20" fill="#101116"/>
+    <rect x="2" y="2" width="1196" height="296" rx="20" fill="url(#grid)"/>
+    <rect x="2" y="2" width="1196" height="3" fill="url(#accent)" opacity=".85"/>
+
+    <rect class="window" x="28" y="24" width="570" height="246" rx="14" fill="#131720" stroke="#ffffff" stroke-opacity=".13"/>
+    <path d="M28 66h570" stroke="#ffffff" stroke-opacity=".1"/>
+    <circle cx="51" cy="45" r="5" fill="#ff6258"/>
+    <circle cx="70" cy="45" r="5" fill="#ffbd2e"/>
+    <circle cx="89" cy="45" r="5" fill="#28c840"/>
+    <text x="312" y="49" fill="#b8c0ce" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">hello.pas</text>
+    <text x="54" y="99" fill="#737e91" font-family="monospace" font-size="13">01</text>
+    <text x="86" y="99" fill="#a48bff" font-family="monospace" font-size="16" font-weight="700">program</text>
+    <text x="169" y="99" fill="#eff3fa" font-family="monospace" font-size="16">Hello;</text>
+    <text x="54" y="131" fill="#737e91" font-family="monospace" font-size="13">02</text>
+    <text x="86" y="131" fill="#a48bff" font-family="monospace" font-size="16" font-weight="700">begin</text>
+    <text x="54" y="163" fill="#737e91" font-family="monospace" font-size="13">03</text>
+    <text x="111" y="163" fill="#9dff00" font-family="monospace" font-size="16">writeln</text>
+    <text x="186" y="163" fill="#eff3fa" font-family="monospace" font-size="16">('Hello, world!');</text>
+    <rect class="cursor" x="354" y="149" width="2" height="19" fill="#39c7ff"/>
+    <text x="54" y="195" fill="#737e91" font-family="monospace" font-size="13">04</text>
+    <text x="86" y="195" fill="#a48bff" font-family="monospace" font-size="16" font-weight="700">end.</text>
+    <text x="54" y="244" fill="#7f899a" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="1">EDIT  /  RUN  /  DEBUG</text>
+
+    <rect class="window" x="622" y="24" width="550" height="246" rx="14" fill="#131720" stroke="#ffffff" stroke-opacity=".13"/>
+    <path d="M622 66h550" stroke="#ffffff" stroke-opacity=".1"/>
+    <text x="648" y="49" fill="#c6ceda" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">ELOPASCAL  /  OUTPUT</text>
+    <circle class="ready" cx="1138" cy="45" r="4" fill="#9dff00"/>
+    <rect x="650" y="85" width="119" height="34" rx="8" fill="#9dff00"/>
+    <path d="m668 95 12 7-12 7z" fill="#101116"/>
+    <text x="723" y="107" fill="#101116" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">RUN PROGRAM</text>
+    <text x="650" y="153" fill="#7f899a" font-family="monospace" font-size="13">$ elo run hello.pas</text>
+    <text x="650" y="190" fill="#f3f6fb" font-family="monospace" font-size="20">Hello, world!</text>
+    <path class="runline" d="M650 216h46" stroke="url(#accent)" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="650" y="246" fill="#9ca7b7" font-family="Arial, Helvetica, sans-serif" font-size="12">A clear view of every step.</text>
+  </g>
+</svg>
