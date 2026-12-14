@@ -9,16 +9,18 @@
   <a href="https://www.instagram.com/elobot0"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow on Instagram" /></a>
 </p>
 
-## 👋 Hey, I'm Abderrahmane
+## <img src="./assets/icons/person.svg" width="20" height="20" alt="" /> About me
 
-🎓 Computer science student at **ESI Alger** · 📍 Blida, Algeria<br />
+<img src="./assets/icons/student.svg" width="18" height="18" alt="" /> Computer science student at **ESI Alger**
+&nbsp; · &nbsp;
+<img src="./assets/icons/location.svg" width="18" height="18" alt="" /> Blida, Algeria<br />
 I learn by building, enjoy exploring how things work, and turn ideas into useful projects.
 
-- 🌱 Currently learning **web development, programming fundamentals, and developer tools**
-- 🧠 Into **problem-solving, clean code, and responsible AI**
-- 🤝 Always up for learning and building with other developers
+- <img src="./assets/icons/learning.svg" width="18" height="18" alt="" /> Currently learning **web development, programming fundamentals, and developer tools**
+- <img src="./assets/icons/ideas.svg" width="18" height="18" alt="" /> Into **problem-solving, clean code, and responsible AI**
+- <img src="./assets/icons/collaboration.svg" width="18" height="18" alt="" /> Always up for learning and building with other developers
 
-## 🧰 My toolbox
+## <img src="./assets/icons/toolbox.svg" width="20" height="20" alt="" /> My toolbox
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -27,7 +29,7 @@ I learn by building, enjoy exploring how things work, and turn ideas into useful
   <img src="https://img.shields.io/badge/Pascal-7B61FF?style=for-the-badge" alt="Pascal" />
 </p>
 
-## 🚀 Featured projects
+## <img src="./assets/icons/code.svg" width="20" height="20" alt="" /> Featured projects
 
 <a href="https://elobot0.vercel.app">
   <img src="./assets/elobot-project.svg" width="100%" alt="Illustration of the elobot website: one creator, many worlds." />
@@ -47,7 +49,7 @@ A Pascal learning playground: write programs, run them, and step through how the
 <a href="https://elopascal.vercel.app"><img src="https://img.shields.io/badge/TRY_ELOPASCAL-7B61FF?style=for-the-badge" alt="Try the EloPascal playground" /></a>
 <a href="https://github.com/AbderrahmaneElorabi/elopascal"><img src="https://img.shields.io/badge/VIEW_SOURCE-111111?style=for-the-badge&logo=github&logoColor=white" alt="View the EloPascal source code" /></a>
 
-## 🐍 GitHub activity in motion
+## <img src="./assets/icons/activity.svg" width="20" height="20" alt="" /> GitHub activity in motion
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbderrahmaneElorabi/AbderrahmaneElorabi/output/github-contribution-grid-snake-dark.svg" />
@@ -58,4 +60,4 @@ A Pascal learning playground: write programs, run them, and step through how the
   <a href="https://github.com/AbderrahmaneElorabi?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-9DFF00?style=for-the-badge&logo=github&logoColor=9DFF00&labelColor=111111" alt="Explore all my GitHub projects" /></a>
 </p>
 
-<p align="center"><b>✨ Keep learning. Keep building. ✨</b></p>
+<p align="center"><b>Keep learning. Keep building.</b></p>
