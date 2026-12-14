@@ -1,36 +1,65 @@
 <p align="center">
-  <img src="./assets/profile-hero.svg" width="100%" alt="ELOBOT — one creator, many worlds. Computer science student, curious builder." />
+  <img src="./assets/profile-hero.svg" width="100%" alt="ELOBOT — Abderrahmane Elorabi, computer science student and builder." />
 </p>
 
 <p align="center">
-  <a href="https://elobot0.vercel.app">PORTFOLIO</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/elorabi-abd-errahmane-49812542b">LINKEDIN</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.youtube.com/@elobot0">YOUTUBE</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/elobot0">INSTAGRAM</a>
+  <a href="https://elobot0.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-9DFF00?style=for-the-badge&logo=vercel&logoColor=9DFF00&labelColor=111111" alt="Visit my portfolio" /></a>
+  <a href="https://www.linkedin.com/in/elorabi-abd-errahmane-49812542b"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://www.youtube.com/@elobot0"><img src="https://img.shields.io/badge/YOUTUBE-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="Visit my YouTube channel" /></a>
+  <a href="https://www.instagram.com/elobot0"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow on Instagram" /></a>
 </p>
 
-## Hey, I'm Abderrahmane
+## 👋 Hey, I'm Abderrahmane
 
-Computer science student at **ESI Alger**, based in Blida, Algeria. I like understanding how things work, learning by building, and turning ideas into useful projects.
+🎓 Computer science student at **ESI Alger** · 📍 Blida, Algeria<br />
+I learn by building, enjoy exploring how things work, and turn ideas into useful projects.
 
-- 🌱 Learning **web development, programming fundamentals, and developer tools**
-- 🧩 Interested in **problem-solving, clean code, and responsible AI**
-- 🤝 Always happy to learn alongside other developers
+- 🌱 Currently learning **web development, programming fundamentals, and developer tools**
+- 🧠 Into **problem-solving, clean code, and responsible AI**
+- 🤝 Always up for learning and building with other developers
 
-## Selected work
+## 🧰 My toolbox
 
-| Project | A little about it | Link |
-| :-- | :-- | :-- |
-| **elobot** | My personal website and creative home on the web. | [Visit the site](https://elobot0.vercel.app) · [Source](https://github.com/AbderrahmaneElorabi/elobot) |
-| **elopascal** | A Pascal compiler project and a way to explore how programming languages work. | [Explore the repository](https://github.com/AbderrahmaneElorabi/elopascal) |
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Pascal-7B61FF?style=for-the-badge" alt="Pascal" />
+</p>
+
+## 🚀 Featured projects
+
+<a href="https://elobot0.vercel.app">
+  <img src="./assets/elobot-project.svg" width="100%" alt="Illustration of the elobot website: one creator, many worlds." />
+</a>
+
+My personal website: a bold creative home inspired by technology, gaming, cameras, audio, and the digital world.
+
+<a href="https://elobot0.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_SITE-9DFF00?style=for-the-badge&logo=vercel&logoColor=9DFF00&labelColor=111111" alt="Open the elobot live website" /></a>
+<a href="https://github.com/AbderrahmaneElorabi/elobot"><img src="https://img.shields.io/badge/VIEW_SOURCE-111111?style=for-the-badge&logo=github&logoColor=white" alt="View the elobot source code" /></a>
+
+<a href="https://elopascal.vercel.app">
+  <img src="./assets/elopascal-project.svg" width="100%" alt="Illustration of EloPascal, a browser-based Pascal coding and learning project." />
+</a>
+
+A Pascal learning playground: write programs, run them, and step through how they work.
+
+<a href="https://elopascal.vercel.app"><img src="https://img.shields.io/badge/TRY_ELOPASCAL-7B61FF?style=for-the-badge" alt="Try the EloPascal playground" /></a>
+<a href="https://github.com/AbderrahmaneElorabi/elopascal"><img src="https://img.shields.io/badge/VIEW_SOURCE-111111?style=for-the-badge&logo=github&logoColor=white" alt="View the EloPascal source code" /></a>
+
+## 📊 GitHub at a glance
 
 <p align="center">
-  <a href="https://github.com/AbderrahmaneElorabi?tab=repositories">MORE PROJECTS&nbsp; ↗</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/AbderrahmaneElorabi">GITHUB PROFILE&nbsp; ↗</a>
+  <img src="https://github-readme-stats.vercel.app/api?username=AbderrahmaneElorabi&show_icons=true&hide_border=true&bg_color=111111&title_color=9DFF00&text_color=F4F4F4&icon_color=7B61FF&rank_icon=github" width="100%" alt="GitHub stats for Abderrahmane Elorabi" />
 </p>
 
-<p align="center"><i>Stay curious. Build with purpose. Keep going.</i></p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AbderrahmaneElorabi&hide_border=true&background=111111&ring=9DFF00&fire=7B61FF&currStreakLabel=9DFF00&sideLabels=F4F4F4&dates=AAAAAA&sideNums=F4F4F4&currStreakNum=F4F4F4" width="100%" alt="GitHub contribution streak for Abderrahmane Elorabi" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbderrahmaneElorabi/AbderrahmaneElorabi/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/AbderrahmaneElorabi/AbderrahmaneElorabi/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake traversing Abderrahmane's GitHub contribution graph" />
+</picture>
+
+<p align="center"><b>✨ Keep learning. Keep building. ✨</b></p>

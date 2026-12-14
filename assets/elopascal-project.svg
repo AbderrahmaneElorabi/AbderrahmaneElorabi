@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">EloPascal — write, run, understand</title>
+  <desc id="description">A preview illustration of a Pascal code editor and terminal for the EloPascal learning playground.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" stroke="#fff" stroke-opacity=".05"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="2" width="1196" height="276" rx="18" fill="#111" stroke="#333" stroke-width="4"/>
+  <rect x="4" y="4" width="1192" height="272" rx="16" fill="url(#grid)"/>
+  <rect x="30" y="29" width="550" height="220" rx="8" fill="#191919" stroke="#444" stroke-width="2"/>
+  <rect x="30" y="29" width="550" height="36" rx="8" fill="#242424"/>
+  <circle cx="51" cy="47" r="5" fill="#FF5F57"/>
+  <circle cx="70" cy="47" r="5" fill="#FEBC2E"/>
+  <circle cx="89" cy="47" r="5" fill="#28C840"/>
+  <text x="305" y="51" fill="#AAA" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">hello.pas</text>
+  <text x="57" y="98" fill="#7B61FF" font-family="monospace" font-size="16" font-weight="700">program</text>
+  <text x="139" y="98" fill="#F4F4F4" font-family="monospace" font-size="16">Hello;</text>
+  <text x="57" y="128" fill="#7B61FF" font-family="monospace" font-size="16" font-weight="700">begin</text>
+  <text x="83" y="158" fill="#9DFF00" font-family="monospace" font-size="16">writeln</text>
+  <text x="157" y="158" fill="#F4F4F4" font-family="monospace" font-size="16">('Hello, world!');</text>
+  <text x="57" y="188" fill="#7B61FF" font-family="monospace" font-size="16" font-weight="700">end.</text>
+  <rect x="610" y="29" width="560" height="220" rx="8" fill="#1B1B1B" stroke="#444" stroke-width="2"/>
+  <rect x="610" y="29" width="560" height="36" rx="8" fill="#242424"/>
+  <text x="638" y="52" fill="#9DFF00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">ELOPASCAL · OUTPUT</text>
+  <rect x="638" y="82" width="95" height="29" rx="4" fill="#9DFF00"/>
+  <text x="685" y="101" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">▶ RUN</text>
+  <text x="638" y="149" fill="#888" font-family="monospace" font-size="13">$ run hello.pas</text>
+  <text x="638" y="183" fill="#F4F4F4" font-family="monospace" font-size="18">Hello, world!</text>
+  <path d="M638 201h10" stroke="#9DFF00" stroke-width="3"/>
+  <text x="665" y="211" fill="#9DFF00" font-family="Arial, Helvetica, sans-serif" font-size="12">WRITE · RUN · DEBUG · LEARN</text>
+</svg>
