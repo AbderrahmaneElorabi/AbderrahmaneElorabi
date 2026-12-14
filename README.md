@@ -47,19 +47,15 @@ A Pascal learning playground: write programs, run them, and step through how the
 <a href="https://elopascal.vercel.app"><img src="https://img.shields.io/badge/TRY_ELOPASCAL-7B61FF?style=for-the-badge" alt="Try the EloPascal playground" /></a>
 <a href="https://github.com/AbderrahmaneElorabi/elopascal"><img src="https://img.shields.io/badge/VIEW_SOURCE-111111?style=for-the-badge&logo=github&logoColor=white" alt="View the EloPascal source code" /></a>
 
-## 📊 GitHub at a glance
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AbderrahmaneElorabi&show_icons=true&hide_border=true&bg_color=111111&title_color=9DFF00&text_color=F4F4F4&icon_color=7B61FF&rank_icon=github" width="100%" alt="GitHub stats for Abderrahmane Elorabi" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=AbderrahmaneElorabi&hide_border=true&background=111111&ring=9DFF00&fire=7B61FF&currStreakLabel=9DFF00&sideLabels=F4F4F4&dates=AAAAAA&sideNums=F4F4F4&currStreakNum=F4F4F4" width="100%" alt="GitHub contribution streak for Abderrahmane Elorabi" />
-</p>
+## 🐍 My GitHub activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbderrahmaneElorabi/AbderrahmaneElorabi/output/github-contribution-grid-snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/AbderrahmaneElorabi/AbderrahmaneElorabi/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake traversing Abderrahmane's GitHub contribution graph" />
 </picture>
+
+<p align="center">
+  <a href="https://github.com/AbderrahmaneElorabi?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-9DFF00?style=for-the-badge&logo=github&logoColor=9DFF00&labelColor=111111" alt="Explore all my GitHub projects" /></a>
+</p>
 
 <p align="center"><b>✨ Keep learning. Keep building. ✨</b></p>
