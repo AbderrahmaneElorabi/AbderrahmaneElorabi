@@ -1,13 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" fill="none" role="img" aria-labelledby="title description">
   <title id="title">ELOBOT — one creator, many worlds</title>
-  <desc id="description">A bold black, lime, and violet profile banner inspired by the elobot website.</desc>
+  <desc id="description">A black, lime, and violet profile banner with gently floating blue bubbles and flowing blue waves.</desc>
   <style>
-    .float { animation: float 5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .float { animation: float 6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
     .pulse { animation: pulse 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
-    @keyframes pulse { 0%, 100% { opacity: .8; } 50% { opacity: 1; } }
+    .bubble-a { animation: bubble-a 8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .bubble-b { animation: bubble-b 10s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .wave-back { animation: drift-left 24s linear infinite; transform-box: view-box; transform-origin: 0 0; }
+    .wave-front { animation: drift-right 30s linear infinite; transform-box: view-box; transform-origin: 0 0; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @keyframes pulse { 0%, 100% { opacity: .65; } 50% { opacity: 1; } }
+    @keyframes bubble-a { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-8px, -12px); } }
+    @keyframes bubble-b { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(9px, -10px); } }
+    @keyframes drift-left { from { transform: translateX(0); } to { transform: translateX(-1200px); } }
+    @keyframes drift-right { from { transform: translateX(-1200px); } to { transform: translateX(0); } }
     @media (prefers-reduced-motion: reduce) {
-      .float, .pulse { animation: none; }
+      .float, .pulse, .bubble-a, .bubble-b, .wave-back, .wave-front { animation: none; }
     }
   </style>
   <defs>
@@ -18,25 +26,51 @@
       <stop stop-color="#7B61FF"/>
       <stop offset="1" stop-color="#9DFF00"/>
     </linearGradient>
+    <linearGradient id="blue-wave" x1="0" y1="310" x2="1200" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#168BFF"/>
+      <stop offset=".55" stop-color="#39C7FF"/>
+      <stop offset="1" stop-color="#168BFF"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="1200" height="400" rx="18"/>
+    </clipPath>
   </defs>
-  <rect width="1200" height="360" rx="18" fill="#111"/>
-  <rect width="1200" height="360" rx="18" fill="url(#grid)"/>
-  <path d="M908 0h274a18 18 0 0 1 18 18v324h-310l-44-44V44z" fill="url(#wash)" opacity=".96"/>
-  <path d="M908 0v318h292" stroke="#111" stroke-width="5"/>
-  <g class="float">
-    <path d="m1058 62 12 32 34 1-27 19 10 33-29-20-28 20 10-33-28-19 35-1z" fill="#111"/>
-    <circle cx="1138" cy="248" r="13" fill="#111"/>
-    <path d="m974 202 20 20-20 20-20-20z" fill="#9DFF00" stroke="#111" stroke-width="4"/>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="400" fill="#111"/>
+    <rect width="1200" height="400" fill="url(#grid)"/>
+    <path d="M908 0h274a18 18 0 0 1 18 18v364h-310l-44-44V44z" fill="url(#wash)" opacity=".96"/>
+    <path d="M908 0v358h292" stroke="#111" stroke-width="5"/>
+    <g class="bubble-a">
+      <circle cx="792" cy="102" r="24" fill="#25BFFF" fill-opacity=".12" stroke="#7BE3FF" stroke-opacity=".7" stroke-width="2"/>
+      <circle cx="792" cy="102" r="7" fill="#7BE3FF" fill-opacity=".8"/>
+      <circle cx="772" cy="82" r="3" fill="#fff"/>
+    </g>
+    <g class="bubble-b">
+      <circle cx="818" cy="226" r="16" fill="#25BFFF" fill-opacity=".15" stroke="#7BE3FF" stroke-opacity=".8" stroke-width="2"/>
+      <circle cx="818" cy="226" r="4" fill="#fff" fill-opacity=".9"/>
+    </g>
+    <g class="float">
+      <path d="m1058 62 12 32 34 1-27 19 10 33-29-20-28 20 10-33-28-19 35-1z" fill="#111"/>
+      <circle cx="1138" cy="248" r="13" fill="#111"/>
+      <path d="m974 202 20 20-20 20-20-20z" fill="#9DFF00" stroke="#111" stroke-width="4"/>
+    </g>
+    <g class="pulse">
+      <circle cx="1117" cy="129" r="7" fill="#fff"/>
+      <circle cx="1018" cy="279" r="5" fill="#fff"/>
+      <circle cx="1159" cy="194" r="5" fill="#111"/>
+    </g>
+    <g class="wave-back">
+      <path d="M0 316C150 286 300 346 450 316S750 286 900 316s225 30 300 0v84H0z" fill="url(#blue-wave)" fill-opacity=".42"/>
+      <path d="M1200 316c150-30 300 30 450 0s300-30 450 0 225 30 300 0v84H1200z" fill="url(#blue-wave)" fill-opacity=".42"/>
+    </g>
+    <g class="wave-front">
+      <path d="M0 345c150-28 300 28 450 0s300-28 450 0 225 28 300 0v55H0z" fill="#168BFF" fill-opacity=".72"/>
+      <path d="M1200 345c150-28 300 28 450 0s300-28 450 0 225 28 300 0v55H1200z" fill="#168BFF" fill-opacity=".72"/>
+    </g>
+    <path d="M52 48h51v7H52z" fill="#9DFF00"/>
+    <text x="52" y="91" fill="#D1D1D1" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3">COMPUTER SCIENCE STUDENT · BUILDER</text>
+    <text x="48" y="194" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="90" font-weight="900" letter-spacing="-5">ELOBOT</text>
+    <text x="54" y="237" fill="#9DFF00" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" letter-spacing="2">ONE CREATOR. MANY WORLDS.</text>
+    <text x="54" y="288" fill="#D1D1D1" font-family="Arial, Helvetica, sans-serif" font-size="17">Curious by nature. Learning by building.</text>
   </g>
-  <g class="pulse">
-    <circle cx="1117" cy="129" r="7" fill="#fff"/>
-    <circle cx="1018" cy="279" r="5" fill="#fff"/>
-    <circle cx="1159" cy="194" r="5" fill="#111"/>
-  </g>
-  <path d="M52 48h51v7H52z" fill="#9DFF00"/>
-  <text x="52" y="91" fill="#D1D1D1" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3">COMPUTER SCIENCE STUDENT · BUILDER</text>
-  <text x="48" y="194" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="90" font-weight="900" letter-spacing="-5">ELOBOT</text>
-  <text x="54" y="237" fill="#9DFF00" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" letter-spacing="2">ONE CREATOR. MANY WORLDS.</text>
-  <text x="54" y="288" fill="#D1D1D1" font-family="Arial, Helvetica, sans-serif" font-size="17">Curious by nature. Learning by building.</text>
-  <path d="M54 319h116" stroke="#7B61FF" stroke-width="5"/>
 </svg>
