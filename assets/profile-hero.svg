@@ -1,72 +1,86 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" fill="none" role="img" aria-labelledby="title description">
   <title id="title">ELOBOT — one creator, many worlds</title>
-  <desc id="description">A black, lime, and violet profile banner with gently floating blue bubbles and flowing blue waves.</desc>
+  <desc id="description">A minimal dark profile banner with a floating blue glass orb and fine animated wave lines.</desc>
   <style>
-    .float { animation: float 6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    .pulse { animation: pulse 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    .bubble-a { animation: bubble-a 8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    .bubble-b { animation: bubble-b 10s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    .wave-back { animation: drift-left 24s linear infinite; transform-box: view-box; transform-origin: 0 0; }
-    .wave-front { animation: drift-right 30s linear infinite; transform-box: view-box; transform-origin: 0 0; }
-    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-    @keyframes pulse { 0%, 100% { opacity: .65; } 50% { opacity: 1; } }
-    @keyframes bubble-a { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-8px, -12px); } }
-    @keyframes bubble-b { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(9px, -10px); } }
+    .orb { animation: levitate 7s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .orbit { animation: revolve 28s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .particle-a { animation: drift-a 8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .particle-b { animation: drift-b 10s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .wave-back { animation: drift-left 32s linear infinite; transform-box: view-box; transform-origin: 0 0; }
+    .wave-front { animation: drift-right 38s linear infinite; transform-box: view-box; transform-origin: 0 0; }
+    @keyframes levitate { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+    @keyframes revolve { to { transform: rotate(360deg); } }
+    @keyframes drift-a { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-7px, -11px); } }
+    @keyframes drift-b { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(8px, -9px); } }
     @keyframes drift-left { from { transform: translateX(0); } to { transform: translateX(-1200px); } }
     @keyframes drift-right { from { transform: translateX(-1200px); } to { transform: translateX(0); } }
     @media (prefers-reduced-motion: reduce) {
-      .float, .pulse, .bubble-a, .bubble-b, .wave-back, .wave-front { animation: none; }
+      .orb, .orbit, .particle-a, .particle-b, .wave-back, .wave-front { animation: none; }
     }
   </style>
   <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" stroke="#fff" stroke-opacity=".07" stroke-width="1"/>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#fff" stroke-opacity=".035" stroke-width="1"/>
     </pattern>
-    <linearGradient id="wash" x1="866" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#7B61FF"/>
-      <stop offset="1" stop-color="#9DFF00"/>
-    </linearGradient>
-    <linearGradient id="blue-wave" x1="0" y1="310" x2="1200" y2="400" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#168BFF"/>
-      <stop offset=".55" stop-color="#39C7FF"/>
-      <stop offset="1" stop-color="#168BFF"/>
+    <radialGradient id="ambient">
+      <stop stop-color="#168BFF" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#168BFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glass" cx=".32" cy=".24" r=".78">
+      <stop stop-color="#ECFCFF" stop-opacity=".95"/>
+      <stop offset=".14" stop-color="#8BE5FF" stop-opacity=".9"/>
+      <stop offset=".48" stop-color="#168BFF" stop-opacity=".82"/>
+      <stop offset=".8" stop-color="#5265D8" stop-opacity=".88"/>
+      <stop offset="1" stop-color="#17223C" stop-opacity=".98"/>
+    </radialGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#168BFF" stop-opacity=".12"/>
+      <stop offset=".5" stop-color="#48D8FF" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#9DFF00" stop-opacity=".18"/>
     </linearGradient>
     <clipPath id="frame">
       <rect width="1200" height="400" rx="18"/>
     </clipPath>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1200" height="400" fill="#111"/>
+    <rect width="1200" height="400" fill="#101116"/>
     <rect width="1200" height="400" fill="url(#grid)"/>
-    <path d="M908 0h274a18 18 0 0 1 18 18v364h-310l-44-44V44z" fill="url(#wash)" opacity=".96"/>
-    <path d="M908 0v358h292" stroke="#111" stroke-width="5"/>
-    <g class="bubble-a">
-      <circle cx="792" cy="102" r="24" fill="#25BFFF" fill-opacity=".12" stroke="#7BE3FF" stroke-opacity=".7" stroke-width="2"/>
-      <circle cx="792" cy="102" r="7" fill="#7BE3FF" fill-opacity=".8"/>
-      <circle cx="772" cy="82" r="3" fill="#fff"/>
+    <circle cx="1020" cy="178" r="190" fill="url(#ambient)"/>
+
+    <g class="particle-a">
+      <circle cx="846" cy="113" r="3" fill="#9DFF00"/>
+      <circle cx="862" cy="126" r="1.5" fill="#D9F9FF"/>
     </g>
-    <g class="bubble-b">
-      <circle cx="818" cy="226" r="16" fill="#25BFFF" fill-opacity=".15" stroke="#7BE3FF" stroke-opacity=".8" stroke-width="2"/>
-      <circle cx="818" cy="226" r="4" fill="#fff" fill-opacity=".9"/>
+    <g class="particle-b">
+      <circle cx="865" cy="247" r="2.5" fill="#48D8FF"/>
+      <circle cx="844" cy="259" r="1.5" fill="#fff" fill-opacity=".72"/>
     </g>
-    <g class="float">
-      <path d="m1058 62 12 32 34 1-27 19 10 33-29-20-28 20 10-33-28-19 35-1z" fill="#111"/>
-      <circle cx="1138" cy="248" r="13" fill="#111"/>
-      <path d="m974 202 20 20-20 20-20-20z" fill="#9DFF00" stroke="#111" stroke-width="4"/>
+
+    <g class="orbit">
+      <ellipse cx="1020" cy="178" rx="132" ry="58" transform="rotate(-24 1020 178)" stroke="#77DFFF" stroke-opacity=".32" stroke-width="1.2"/>
+      <circle cx="1152" cy="178" r="4" fill="#9DFF00"/>
+      <circle cx="888" cy="178" r="2" fill="#D9F9FF"/>
     </g>
-    <g class="pulse">
-      <circle cx="1117" cy="129" r="7" fill="#fff"/>
-      <circle cx="1018" cy="279" r="5" fill="#fff"/>
-      <circle cx="1159" cy="194" r="5" fill="#111"/>
+    <ellipse cx="1020" cy="178" rx="106" ry="106" stroke="#fff" stroke-opacity=".08" stroke-width="1"/>
+    <g class="orb">
+      <circle cx="1020" cy="178" r="78" fill="url(#glass)" stroke="#DDF8FF" stroke-opacity=".55" stroke-width="1.5"/>
+      <ellipse cx="993" cy="148" rx="25" ry="11" transform="rotate(-32 993 148)" fill="#fff" fill-opacity=".38"/>
+      <path d="M969 207c24 20 57 25 86 9" stroke="#DDF8FF" stroke-opacity=".35" stroke-width="1.5" stroke-linecap="round"/>
     </g>
+
     <g class="wave-back">
-      <path d="M0 316C150 286 300 346 450 316S750 286 900 316s225 30 300 0v84H0z" fill="url(#blue-wave)" fill-opacity=".42"/>
-      <path d="M1200 316c150-30 300 30 450 0s300-30 450 0 225 30 300 0v84H1200z" fill="url(#blue-wave)" fill-opacity=".42"/>
+      <path d="M0 344C75 326 225 362 300 344S525 326 600 344s225 18 300 0 225-18 300 0" stroke="url(#wave)" stroke-opacity=".12" stroke-width="7"/>
+      <path d="M1200 344c75-18 225 18 300 0s225-18 300 0 225 18 300 0 225-18 300 0" stroke="url(#wave)" stroke-opacity=".12" stroke-width="7"/>
+      <path d="M0 344C75 326 225 362 300 344S525 326 600 344s225 18 300 0 225-18 300 0" stroke="url(#wave)" stroke-width="1.5"/>
+      <path d="M1200 344c75-18 225 18 300 0s225-18 300 0 225 18 300 0 225-18 300 0" stroke="url(#wave)" stroke-width="1.5"/>
     </g>
     <g class="wave-front">
-      <path d="M0 345c150-28 300 28 450 0s300-28 450 0 225 28 300 0v55H0z" fill="#168BFF" fill-opacity=".72"/>
-      <path d="M1200 345c150-28 300 28 450 0s300-28 450 0 225 28 300 0v55H1200z" fill="#168BFF" fill-opacity=".72"/>
+      <path d="M0 370C75 357 225 383 300 370S525 357 600 370s225 13 300 0 225-13 300 0" stroke="#168BFF" stroke-opacity=".1" stroke-width="6"/>
+      <path d="M1200 370c75-13 225 13 300 0s225-13 300 0 225 13 300 0 225-13 300 0" stroke="#168BFF" stroke-opacity=".1" stroke-width="6"/>
+      <path d="M0 370C75 357 225 383 300 370S525 357 600 370s225 13 300 0 225-13 300 0" stroke="#65D9FF" stroke-opacity=".55" stroke-width="1.2"/>
+      <path d="M1200 370c75-13 225 13 300 0s225-13 300 0 225 13 300 0 225-13 300 0" stroke="#65D9FF" stroke-opacity=".55" stroke-width="1.2"/>
     </g>
+
     <path d="M52 48h51v7H52z" fill="#9DFF00"/>
     <text x="52" y="91" fill="#D1D1D1" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3">COMPUTER SCIENCE STUDENT · BUILDER</text>
     <text x="48" y="194" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="90" font-weight="900" letter-spacing="-5">ELOBOT</text>

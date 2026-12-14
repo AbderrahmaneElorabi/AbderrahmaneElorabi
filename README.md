@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-hero.svg" width="100%" alt="ELOBOT — Abderrahmane Elorabi, computer science student and builder, with floating bubbles and blue waves." />
+  <img src="./assets/profile-hero.svg" width="100%" alt="ELOBOT — Abderrahmane Elorabi, computer science student and builder, with a floating glass orb and fine blue wave lines." />
 </p>
 
 <p align="center">
