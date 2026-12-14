@@ -47,11 +47,11 @@ A Pascal learning playground: write programs, run them, and step through how the
 <a href="https://elopascal.vercel.app"><img src="https://img.shields.io/badge/TRY_ELOPASCAL-7B61FF?style=for-the-badge" alt="Try the EloPascal playground" /></a>
 <a href="https://github.com/AbderrahmaneElorabi/elopascal"><img src="https://img.shields.io/badge/VIEW_SOURCE-111111?style=for-the-badge&logo=github&logoColor=white" alt="View the EloPascal source code" /></a>
 
-## 🐍 My GitHub activity
+## 🐍 GitHub activity in motion
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbderrahmaneElorabi/AbderrahmaneElorabi/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/AbderrahmaneElorabi/AbderrahmaneElorabi/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake traversing Abderrahmane's GitHub contribution graph" />
+  <img src="https://raw.githubusercontent.com/AbderrahmaneElorabi/AbderrahmaneElorabi/output/github-contribution-grid-snake.svg" width="100%" alt="Animated blue and lime snake moving across Abderrahmane's contribution graph" />
 </picture>
 
 <p align="center">
