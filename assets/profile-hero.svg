@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">ELOBOT — one creator, many worlds</title>
+  <desc id="description">A bold black, lime, and violet profile banner inspired by the elobot website.</desc>
+  <style>
+    .float { animation: float 5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .pulse { animation: pulse 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+    @keyframes pulse { 0%, 100% { opacity: .8; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .float, .pulse { animation: none; }
+    }
+  </style>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#fff" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="wash" x1="866" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7B61FF"/>
+      <stop offset="1" stop-color="#9DFF00"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="18" fill="#111"/>
+  <rect width="1200" height="360" rx="18" fill="url(#grid)"/>
+  <path d="M908 0h274a18 18 0 0 1 18 18v324h-310l-44-44V44z" fill="url(#wash)" opacity=".96"/>
+  <path d="M908 0v318h292" stroke="#111" stroke-width="5"/>
+  <g class="float">
+    <path d="m1058 62 12 32 34 1-27 19 10 33-29-20-28 20 10-33-28-19 35-1z" fill="#111"/>
+    <circle cx="1138" cy="248" r="13" fill="#111"/>
+    <path d="m974 202 20 20-20 20-20-20z" fill="#9DFF00" stroke="#111" stroke-width="4"/>
+  </g>
+  <g class="pulse">
+    <circle cx="1117" cy="129" r="7" fill="#fff"/>
+    <circle cx="1018" cy="279" r="5" fill="#fff"/>
+    <circle cx="1159" cy="194" r="5" fill="#111"/>
+  </g>
+  <path d="M52 48h51v7H52z" fill="#9DFF00"/>
+  <text x="52" y="91" fill="#D1D1D1" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3">COMPUTER SCIENCE STUDENT · BUILDER</text>
+  <text x="48" y="194" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="90" font-weight="900" letter-spacing="-5">ELOBOT</text>
+  <text x="54" y="237" fill="#9DFF00" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" letter-spacing="2">ONE CREATOR. MANY WORLDS.</text>
+  <text x="54" y="288" fill="#D1D1D1" font-family="Arial, Helvetica, sans-serif" font-size="17">Curious by nature. Learning by building.</text>
+  <path d="M54 319h116" stroke="#7B61FF" stroke-width="5"/>
+</svg>
